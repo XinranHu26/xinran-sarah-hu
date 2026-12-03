@@ -48,7 +48,7 @@ export default function Page() {
       <section className="py-10">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-xl font-bold tracking-tight text-gray-900 dark:text-gray-100">
-            Funded Projects
+            Funded Projects (as Research Assistant)
           </h2>
           <span className="text-sm text-gray-500 dark:text-gray-400">
             Total awarded: {totalAwarded}
