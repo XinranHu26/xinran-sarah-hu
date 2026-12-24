@@ -15,7 +15,7 @@ const education: Degree[] = [
     field: 'Construction Management Technology',
     institution: 'Purdue University',
     location: 'West Lafayette, IN',
-    date: 'Expected May 2027',
+    date: 'Expected August 2027',
     advisor: 'Dr. Yunfeng (Cindy) Chen',
     thesisLabel: 'Dissertation',
     thesis:

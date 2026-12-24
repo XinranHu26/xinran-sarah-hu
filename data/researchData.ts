@@ -55,37 +55,34 @@ export interface Theme {
   title: string
   description: string
   tags: string[]
+  /** Set on work that predates the three current areas */
+  earlier?: boolean
 }
 
 export const researchThemes: Theme[] = [
   {
-    title: 'Markerless Human Pose Estimation in the Field',
+    title: 'AI and Computer Vision in Construction',
     description:
-      'Validating computer vision pose estimation models against Xsens inertial motion capture in real transportation maintenance work, so that ergonomic risk can be assessed from ordinary video rather than a lab setup.',
-    tags: ['Computer Vision', 'Motion Capture', 'Validation'],
+      'An automated, personalized ergonomic risk assessment system for highway maintenance work. It applies pose estimation to roughly 1,600 videos of crews at work and estimates each worker\u2019s risk. Most vision-based methods of this kind are built and validated on laboratory or simulated data; I validated this one against Xsens wearable motion capture during live maintenance work across multiple INDOT districts. Agencies can assess risk across a workforce without interrupting operations.',
+    tags: ['Computer Vision', 'Pose Estimation', 'Field Validation'],
   },
   {
-    title: 'Exoskeletons and Ergonomic Tools for Highway Crews',
+    title: 'Construction Safety and Health',
     description:
-      'Field studies measuring how passive back exoskeletons and add-on ergonomic shovel handles change trunk and shoulder kinematics, muscle activity, and perceived exertion during shoveling and lifting.',
-    tags: ['Wearable Sensing', 'EMG', 'Usability'],
+      'Measuring what maintenance tasks demand of workers, and testing whether ergonomic tools actually help. Field studies of passive back exoskeletons and add-on ergonomic handles combine trunk and shoulder kinematics, muscle activity, and physiological measures of fatigue with workers\u2019 own acceptance of the devices \u2014 so agencies can choose equipment that lowers demand and that crews will actually use.',
+    tags: ['Wearable Sensing', 'EMG', 'Fatigue', 'Usability'],
   },
   {
-    title: 'Physiological Sensing of Physical Fatigue',
+    title: 'Workforce Development',
     description:
-      'Classifying fatigue levels from heart rate, electrodermal activity, and skin temperature collected on working crews, and relating exertion to worker characteristics such as BMI, age, and tenure.',
-    tags: ['Physiological Signals', 'Machine Learning', 'Occupational Health'],
+      'Examining where and when transportation workers leave the agency. Analysis of INDOT exit surveys found turnover rising from the third year of service. Existing transportation workforce studies focus mainly on compensation and human resource practices; this work brings human factors into retention research, so agencies can target retention efforts by career stage and job type.',
+    tags: ['Workforce', 'Retention', 'Survey Analysis'],
   },
   {
-    title: 'Workforce Development and Retention',
+    title: 'Earlier Work: BIM and Project Organization Networks',
     description:
-      'Analyzing exit survey data and career trajectories of early-career highway technicians to understand why workers leave and what training and support would keep them.',
-    tags: ['Workforce', 'Survey Analysis', 'Transportation'],
-  },
-  {
-    title: 'BIM and Project Organization Networks',
-    description:
-      'Earlier work using network analysis to study how building information modeling affects project performance across life-cycle stages, and how organizations synchronize in response to complex project delays.',
+      'Network analysis of how building information modeling affects project performance across life-cycle stages, and how organizations synchronize in response to complex project delays.',
     tags: ['BIM', 'Network Analysis', 'Project Management'],
+    earlier: true,
   },
 ]

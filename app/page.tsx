@@ -52,7 +52,7 @@ export default function Page() {
   const mainContent = coreContent(author)
   const { name, avatar, occupation, company, tagline } = mainContent
 
-  const topicOrder = ['BIM', 'Ergonomics', 'Fatigue', 'Usability']
+  const topicOrder = ['AI & Computer Vision', 'Safety & Health', 'Earlier Work']
   const selected = publications
     .flatMap((group) => group.items)
     .filter((pub) => pub.selected)
@@ -212,28 +212,30 @@ export default function Page() {
             All projects &rarr;
           </Link>
         </div>
-        <div className="mt-6 grid gap-6 sm:grid-cols-2">
-          {researchThemes.slice(0, 4).map((theme) => (
-            <div
-              key={theme.title}
-              className="rounded-lg border border-gray-200 p-5 dark:border-gray-700"
-            >
-              <h3 className="font-semibold text-gray-900 dark:text-gray-100">{theme.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-400">
-                {theme.description}
-              </p>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {theme.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-primary-600 dark:text-primary-400 rounded bg-gray-100 px-2 py-0.5 text-xs dark:bg-gray-800"
-                  >
-                    {tag}
-                  </span>
-                ))}
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {researchThemes
+            .filter((theme) => !theme.earlier)
+            .map((theme) => (
+              <div
+                key={theme.title}
+                className="rounded-lg border border-gray-200 p-5 dark:border-gray-700"
+              >
+                <h3 className="font-semibold text-gray-900 dark:text-gray-100">{theme.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-400">
+                  {theme.description}
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {theme.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-primary-600 dark:text-primary-400 rounded bg-gray-100 px-2 py-0.5 text-xs dark:bg-gray-800"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
         </div>
       </div>
 

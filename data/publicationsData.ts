@@ -96,7 +96,7 @@ const publications: PublicationGroup[] = [
       {
         key: 'C10',
         selected: true,
-        topic: 'Usability',
+        topic: 'Safety & Health',
         authors: 'Hu, X., Guo, X., Chen, Y., & Zhang, J.',
         year: '2025',
         title:
@@ -116,7 +116,7 @@ const publications: PublicationGroup[] = [
       {
         key: 'C08',
         selected: true,
-        topic: 'Ergonomics',
+        topic: 'AI & Computer Vision',
         authors: 'Hu, X., Guo, X., Chen, Y., & Zhang, J.',
         year: '2024',
         title:
@@ -128,7 +128,7 @@ const publications: PublicationGroup[] = [
       {
         key: 'C07',
         selected: true,
-        topic: 'Fatigue',
+        topic: 'Safety & Health',
         authors: 'Hu, X., Guo, X., Chen, Y., & Zhang, J.',
         year: '2024',
         title:
@@ -149,7 +149,7 @@ const publications: PublicationGroup[] = [
       {
         key: 'C05',
         selected: true,
-        topic: 'BIM',
+        topic: 'Earlier Work',
         authors: 'Hu, X., Guo, X., & Chen, Y.',
         year: '2024',
         title: "BIM's impact on project management performance",
@@ -165,6 +165,7 @@ const publications: PublicationGroup[] = [
         venue:
           '14th International Conference on Applied Human Factors and Ergonomics, San Francisco, CA',
         doi: 'https://dx.doi.org/10.54941/ahfe1003044',
+        note: 'Best Paper Award',
       },
       {
         key: 'C03',

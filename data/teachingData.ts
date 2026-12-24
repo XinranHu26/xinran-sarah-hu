@@ -66,7 +66,7 @@ export const mentoring: Mentee[] = [
     name: 'Hongyu Tu and Yipeng Wei',
     level: 'Ph.D. students, Purdue University',
     role: 'Research mentor',
-    period: 'Fall 2026',
+    period: 'Fall 2026 – Present',
   },
   {
     name: 'Vivek Reddy Puttha',
